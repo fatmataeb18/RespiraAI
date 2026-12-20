@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset - never upload
+data/*
+!data/.gitkeep
+
+# Model checkpoints and large artifacts
+artifacts/*.pt
+artifacts/*.pth
+artifacts/*.ckpt
+artifacts/*.onnx
+
+# Outputs and cache
+outputs/*
+!outputs/.gitkeep
+.cache/
+cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
